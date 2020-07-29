@@ -1,1 +1,2 @@
-Welcome to the Employee-and-Company-Hiring-Model wiki!
+# Hiring Model - Not Happy or Happy Employees
+By Naeemah Aliya Small
